@@ -1,0 +1,16 @@
+## Compact ablation — conversations.json
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Advanced no-compact | 2903 | 27546 | 1.000 | 5.00 | 527 | 0 |
+| Advanced default | 2903 | 27546 | 1.000 | 5.00 | 527 | 0 |
+| Advanced threshold=300 | 2903 | 27387 | 1.000 | 5.00 | 527 | 1 |
+
+## Compact ablation — advanced_long_context.json
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Advanced no-compact | 2730 | 24257 | 1.000 | 5.00 | 324 | 0 |
+| Advanced default | 2730 | 9218 | 1.000 | 5.00 | 324 | 12 |
+| Advanced threshold=300 | 2730 | 8835 | 1.000 | 5.00 | 324 | 28 |
+

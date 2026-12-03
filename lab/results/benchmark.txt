@@ -1,0 +1,18 @@
+## Standard benchmark
+Dataset: conversations.json — 10 conversation, 101 lượt, 14 câu recall
+Config: compact_threshold_tokens=600, compact_keep_messages=4, estimator=ceil(chars/4)
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 3126 | 15526 | 0.000 | 1.00 | 0 | 0 |
+| Advanced | 2903 | 27546 | 1.000 | 5.00 | 527 | 0 |
+
+## Long-Context Stress benchmark
+Dataset: advanced_long_context.json — 1 conversation, 16 lượt, 3 câu recall
+Config: compact_threshold_tokens=600, compact_keep_messages=4, estimator=ceil(chars/4)
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2671 | 22141 | 0.000 | 1.00 | 0 | 0 |
+| Advanced | 2730 | 9218 | 1.000 | 5.00 | 324 | 12 |
+
